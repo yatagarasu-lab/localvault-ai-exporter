@@ -1,5 +1,9 @@
 # LocalVault AI Exporter — 100% Local ChatGPT, Claude & Gemini to Obsidian Markdown & CJK PDF
 
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_Free_v1.1.0-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lcncebpknchljefaogbklgihpeojnpbg)
+
+> 🌐 **Official Chrome Web Store (1-Click Free Install):** [Install LocalVault AI Exporter on Chrome Web Store](https://chromewebstore.google.com/detail/lcncebpknchljefaogbklgihpeojnpbg)
+
 [![Live In-Browser Demo](https://img.shields.io/badge/Live%20Demo-100%25%20In--Browser%20(Free)-10b981)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/localvault/?src=github_lv)
 [![Zero Telemetry](https://img.shields.io/badge/Cloud%20Upload-0%20Bytes%20(NDA%20Safe)-3b82f6)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/localvault/?src=github_lv)
 [![One-Time Pro](https://img.shields.io/badge/Pro%20Chrome%20Extension-One--Time%20%C2%A51%2C480%20(~%2410)-f59e0b)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/go/stripe/tool_localvault_pro_1480?src=github_lv)
